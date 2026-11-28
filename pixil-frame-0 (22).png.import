@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dapqafjxjxjgs"
-path="res://.godot/imported/soulbar.png-8d7a6c45f4c11b1da5389d7365d13830.ctex"
+uid="uid://dsm3q2pktbpfk"
+path="res://.godot/imported/pixil-frame-0 (22).png-03fbfbeed53bbc4a8d9479ca5930f742.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://soulbar.png"
-dest_files=["res://.godot/imported/soulbar.png-8d7a6c45f4c11b1da5389d7365d13830.ctex"]
+source_file="res://pixil-frame-0 (22).png"
+dest_files=["res://.godot/imported/pixil-frame-0 (22).png-03fbfbeed53bbc4a8d9479ca5930f742.ctex"]
 
 [params]
 

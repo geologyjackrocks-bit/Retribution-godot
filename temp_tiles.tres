@@ -1,0 +1,24 @@
+[gd_resource type="TileSet" format=3 uid="uid://cu1j5aws455pc"]
+
+[ext_resource type="Texture2D" uid="uid://clu4po6lenlnk" path="res://temp_tiles.png" id="1_h37cr"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r3fl7"]
+texture = ExtResource("1_h37cr")
+texture_region_size = Vector2i(1, 1)
+3:0/0 = 0
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, 0.5)
+1:0/0/custom_data_0 = true
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, 0.5)
+2:0/0 = 0
+2:0/0/custom_data_1 = true
+
+[resource]
+tile_size = Vector2i(1, 1)
+physics_layer_0/collision_layer = 1
+custom_data_layer_0/name = "Deathbrick"
+custom_data_layer_0/type = 1
+custom_data_layer_1/name = "Breakable"
+custom_data_layer_1/type = 1
+sources/1 = SubResource("TileSetAtlasSource_r3fl7")

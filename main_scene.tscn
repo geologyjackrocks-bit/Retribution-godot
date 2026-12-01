@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://b7vnxdy3m863h" path="res://icon.svg" id="2_2c62f"]
 [ext_resource type="Texture2D" uid="uid://c3ht7xy11iwt7" path="res://preist-perchance-pixilart1.png" id="2_hq1ik"]
 [ext_resource type="Texture2D" uid="uid://clu4po6lenlnk" path="res://temp_tiles.png" id="3_d5x1h"]
+[ext_resource type="Script" uid="uid://c4mdu0juoxynv" path="res://soulbar.gd" id="3_hq1ik"]
 [ext_resource type="Texture2D" uid="uid://xxd1cl571p3x" path="res://soulbar-pixilart (1).png" id="4_hq1ik"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8mm7a"]
@@ -61,11 +62,10 @@ offset_bottom = 18.0
 grow_horizontal = 0
 pivot_offset = Vector2(27, 13.666666)
 texture = SubResource("CompressedTexture2D_8mm7a")
-region_rect = Rect2(0, 0, 50, 8)
-patch_margin_left = 1
+region_rect = Rect2(1, 0, 48, 8)
 patch_margin_top = 1
-patch_margin_right = 1
 patch_margin_bottom = 1
+script = ExtResource("3_hq1ik")
 
 [node name="Frame" type="Sprite2D" parent="CharacterBody2D/Soulbar" unique_id=124987588]
 texture = ExtResource("4_hq1ik")

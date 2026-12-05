@@ -61,25 +61,22 @@ func _physics_process(delta: float) -> void:
 		sprite.flip_h = true
 	if facing == "right" and not is_dashing:
 		sprite.flip_h = false
-
-
+	
 	if is_dashing:
 		soul_use = true
 	else:
 		soul_use = false
-
+	
 	# Handle jump.
 	if Input.is_action_pressed("Jump") and (is_on_floor() or cyote > 0):
 		velocity.y = jump_velocity
-
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
+	
 	if Input.is_action_pressed("Left"):
-		if not velocity.x > 75:
+		if not velocity.x < -250:
 			velocity.x -= speed
 		facing = "left"
 	if Input.is_action_pressed("Right"):
-		if not velocity.x < -75:
+		if not velocity.x > 250:
 			velocity.x += speed
 		facing = "right"
 	

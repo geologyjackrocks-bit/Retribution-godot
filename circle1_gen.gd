@@ -3,10 +3,10 @@ var room_number = 0
 var room_type = 1
 var prev_room_type = 0
 const room_scenes: Array[PackedScene] = [
-	preload("res://level_0.tscn"),
-	preload("res://level_1.tscn"),
-	preload("res://level_2.tscn"),
-	preload("res://level_3.tscn")
+	preload("res://levels/level_0.tscn"),
+	preload("res://levels/level_1.tscn"),
+	preload("res://levels/level_2.tscn"),
+	preload("res://levels/level_3.tscn")
 ]
 var spawned_rooms: Array[PackedScene] = []
 

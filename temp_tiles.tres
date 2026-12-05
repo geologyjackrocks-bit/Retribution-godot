@@ -1,6 +1,11 @@
 [gd_resource type="TileSet" format=3 uid="uid://cu1j5aws455pc"]
 
+[ext_resource type="Texture2D" uid="uid://dotngpxv441ur" path="res://tiles/floor1.png" id="1_8teb7"]
 [ext_resource type="Texture2D" uid="uid://clu4po6lenlnk" path="res://temp_tiles.png" id="1_h37cr"]
+[ext_resource type="Texture2D" uid="uid://bc7w2nc32sood" path="res://tiles/floor2.png" id="3_52tv2"]
+[ext_resource type="Texture2D" uid="uid://1awnt6vh57nv" path="res://tiles/floor3.png" id="4_si00n"]
+[ext_resource type="Texture2D" uid="uid://cqbnsl28othfv" path="res://tiles/floor4.png" id="5_pti8n"]
+[ext_resource type="Texture2D" uid="uid://b5gn1opb60ms6" path="res://tiles/floor5.png" id="6_bpiaa"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r3fl7"]
 texture = ExtResource("1_h37cr")
@@ -8,17 +13,50 @@ texture_region_size = Vector2i(1, 1)
 3:0/0 = 0
 1:0/0 = 0
 1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, 0.5)
+1:0/0/physics_layer_1/polygon_0/points = PackedVector2Array(-0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, 0.5)
 1:0/0/custom_data_0 = true
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, 0.5)
 2:0/0 = 0
 2:0/0/custom_data_1 = true
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8teb7"]
+texture = ExtResource("6_bpiaa")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_52tv2"]
+texture = ExtResource("1_8teb7")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_si00n"]
+texture = ExtResource("3_52tv2")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pti8n"]
+texture = ExtResource("4_si00n")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bpiaa"]
+texture = ExtResource("5_pti8n")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+
 [resource]
-tile_size = Vector2i(1, 1)
+tile_size = Vector2i(32, 32)
 physics_layer_0/collision_layer = 1
+physics_layer_1/collision_layer = 4
+physics_layer_1/collision_mask = 4
 custom_data_layer_0/name = "Deathbrick"
 custom_data_layer_0/type = 1
 custom_data_layer_1/name = "Breakable"
 custom_data_layer_1/type = 1
 sources/1 = SubResource("TileSetAtlasSource_r3fl7")
+sources/6 = SubResource("TileSetAtlasSource_52tv2")
+sources/7 = SubResource("TileSetAtlasSource_si00n")
+sources/8 = SubResource("TileSetAtlasSource_pti8n")
+sources/9 = SubResource("TileSetAtlasSource_bpiaa")
+sources/10 = SubResource("TileSetAtlasSource_8teb7")

@@ -1,6 +1,9 @@
 extends CharacterBody2D
 
 #oh shoot its dash time
+var speed = 300.0
+var acceleration = 1000.0
+var friction = 800
 const DASH_SPEED = 900
 const DASH_TIME = 0.15
 const DASH_COOLDOWN = 0.5
@@ -17,7 +20,6 @@ var direction = 0
 @onready var base_scale = sprite.scale   # (0.156, 0.234)
 
 
-var speed = 300
 const jump_velocity= -400.0
 var cyote = 0
 func cyote_frame() -> void:
@@ -41,12 +43,12 @@ func _physics_process(delta: float) -> void:
 	soul_bar()
 	$var_lable.text = str(velocity.x)
 	# $var_lable.text = str(soul)
-	if not is_on_floor() and not is_dashing:
+	if not is_dashing:
 		velocity += get_gravity() * delta
 
 #sprinting time
-	speed = 25 if Input.is_action_pressed("Sprint") else 15
-	
+	speed = 700 if Input.is_action_pressed("Sprint") else 500
+
 
 	if Input.is_action_pressed("Dash") and not soul < 0 and not is_on_floor():
 		is_dashing = true
@@ -71,13 +73,15 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("Jump") and (is_on_floor() or cyote > 0):
 		velocity.y = jump_velocity
 	
-	if Input.is_action_pressed("Left"):
-		if not velocity.x < -250:
-			velocity.x -= speed
+	var direction := Input.get_axis("Left", "Right")
+	if direction != 0:
+		velocity.x = move_toward(velocity.x, direction * speed, acceleration * delta)
+	else:
+		velocity.x = move_toward(velocity.x, 0, friction * delta)
+	if direction == -1:
 		facing = "left"
-	if Input.is_action_pressed("Right"):
-		if not velocity.x > 250:
-			velocity.x += speed
-		facing = "right"
+	else:
+		if direction == 1:
+			facing = "right"
 	
 	move_and_slide()

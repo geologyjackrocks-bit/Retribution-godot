@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://4mbj512ctl5e"]
+
+[node name="plyaer" type="RigidBody2D" unique_id=154012239]

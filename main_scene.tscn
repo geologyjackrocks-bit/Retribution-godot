@@ -3,9 +3,10 @@
 [ext_resource type="Script" uid="uid://mh11diqmeu6n" path="res://scripts/character_body_2d.gd" id="1_gyfs4"]
 [ext_resource type="Script" uid="uid://c7hj1kav8epem" path="res://scripts/circle1_gen.gd" id="1_nfk4m"]
 [ext_resource type="Texture2D" uid="uid://b7vnxdy3m863h" path="res://icon.svg" id="2_2c62f"]
-[ext_resource type="Texture2D" uid="uid://c3ht7xy11iwt7" path="res://preist-perchance-pixilart1.png" id="2_hq1ik"]
+[ext_resource type="Texture2D" uid="uid://b1jguh0t3kbtw" path="res://Aseprite/preist2.png" id="3_66tet"]
 [ext_resource type="Script" uid="uid://c4mdu0juoxynv" path="res://soulbar.gd" id="3_hq1ik"]
 [ext_resource type="Texture2D" uid="uid://xxd1cl571p3x" path="res://soulbar-pixilart (1).png" id="4_hq1ik"]
+[ext_resource type="Texture2D" uid="uid://dxo4yfrxmirlk" path="res://Aseprite/preist1.png" id="6_7ycvg"]
 [ext_resource type="TileSet" uid="uid://cu1j5aws455pc" path="res://temp_tiles.tres" id="6_hq1ik"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8mm7a"]
@@ -13,7 +14,10 @@ load_path = "res://.godot/imported/pixil-frame-0 (22).png-03fbfbeed53bbc4a8d9479
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kdf6o"]
 radius = 13.0
-height = 88.0
+height = 104.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1cxy6"]
+radius = 6.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hpj17"]
 size = Vector2(868, 20)
@@ -22,7 +26,7 @@ size = Vector2(868, 20)
 script = ExtResource("1_nfk4m")
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1430633823]
-position = Vector2(160, -189)
+position = Vector2(100, -176)
 up_direction = Vector2(-0.14477535, -0.9894646)
 script = ExtResource("1_gyfs4")
 metadata/_edit_group_ = true
@@ -62,7 +66,7 @@ metadata/_edit_use_anchors_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=2036524572]
 scale = Vector2(2.6250012, 2.625008)
-texture = ExtResource("2_hq1ik")
+texture = ExtResource("6_7ycvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1008267083]
 shape = SubResource("CapsuleShape2D_kdf6o")
@@ -70,10 +74,27 @@ shape = SubResource("CapsuleShape2D_kdf6o")
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=2037479417]
 position_smoothing_speed = 7.0
 
-[node name="RayCast2D" type="RayCast2D" parent="CharacterBody2D" unique_id=1162493917]
-target_position = Vector2(0, 0)
-collision_mask = 4
-hit_from_inside = true
+[node name="Hand R" type="RigidBody2D" parent="CharacterBody2D" unique_id=338723882]
+position = Vector2(30, 5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D/Hand R" unique_id=1194603291]
+shape = SubResource("CircleShape2D_1cxy6")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D/Hand R" unique_id=1722481966]
+position = Vector2(0, -2.625)
+scale = Vector2(2.625, 2.625)
+texture = ExtResource("3_66tet")
+
+[node name="Hand L" type="RigidBody2D" parent="CharacterBody2D" unique_id=1486131677]
+position = Vector2(-30, 5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D/Hand L" unique_id=1041792075]
+shape = SubResource("CircleShape2D_1cxy6")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D/Hand L" unique_id=1846684966]
+position = Vector2(0, -2.625)
+scale = Vector2(2.625, 2.625)
+texture = ExtResource("3_66tet")
 
 [node name="Ground" type="StaticBody2D" parent="." unique_id=131997674]
 position = Vector2(174, 616)

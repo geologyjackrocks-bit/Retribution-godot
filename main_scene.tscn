@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://mh11diqmeu6n" path="res://scripts/character_body_2d.gd" id="1_gyfs4"]
 [ext_resource type="Script" uid="uid://c7hj1kav8epem" path="res://scripts/circle1_gen.gd" id="1_nfk4m"]
 [ext_resource type="Texture2D" uid="uid://b7vnxdy3m863h" path="res://icon.svg" id="2_2c62f"]
-[ext_resource type="Script" uid="uid://c4mdu0juoxynv" path="res://soulbar.gd" id="3_hq1ik"]
+[ext_resource type="Script" uid="uid://c4mdu0juoxynv" path="res://scripts/soulbar.gd" id="3_hq1ik"]
 [ext_resource type="Texture2D" uid="uid://xxd1cl571p3x" path="res://soulbar-pixilart (1).png" id="4_hq1ik"]
 [ext_resource type="Texture2D" uid="uid://d2dx6rytordel" path="res://Aseprite/pixil-frame-0.png" id="5_nfk4m"]
 

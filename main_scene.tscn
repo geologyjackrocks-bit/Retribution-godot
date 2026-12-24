@@ -11,8 +11,8 @@
 load_path = "res://.godot/imported/pixil-frame-0 (22).png-03fbfbeed53bbc4a8d9479ca5930f742.ctex"
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kdf6o"]
-radius = 13.0
-height = 104.0
+radius = 12.0
+height = 92.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hpj17"]
 size = Vector2(868, 20)
